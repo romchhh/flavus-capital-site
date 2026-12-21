@@ -71,23 +71,15 @@ export default function Stats() {
               className="pointer-events-none absolute inset-0 opacity-40"
               style={{
                 background:
-                  "radial-gradient(ellipse at 12% 20%, rgba(255,255,255,0.14), transparent 42%), radial-gradient(ellipse at 88% 80%, rgba(56,140,180,0.22), transparent 45%)",
+                  "radial-gradient(ellipse at 12% 20%, rgba(255,255,255,0.14), transparent 42%), radial-gradient(ellipse at 88% 80%, rgba(242,102,43,0.28), transparent 45%)",
               }}
               aria-hidden
             />
 
             <div
-              className="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] opacity-[0.16] md:h-[62%] md:opacity-[0.18]"
+              className="brand-pattern pointer-events-none absolute inset-0 opacity-[0.08]"
               aria-hidden
-            >
-              <Image
-                src="/media/dubai-skyline-silhouette.webp"
-                alt=""
-                fill
-                className="object-contain object-bottom brightness-0 invert"
-                sizes="1400px"
-              />
-            </div>
+            />
 
             <div className="relative grid grid-cols-2 gap-10 lg:grid-cols-4 lg:gap-7">
               {stats.map((item, index) => (

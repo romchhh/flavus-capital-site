@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
 import { fadeUp } from "@/lib/motion";
 import { useEnquiry } from "./EnquiryProvider";
@@ -21,24 +20,15 @@ export default function FinalCta() {
             className="pointer-events-none absolute inset-0 opacity-50"
             style={{
               background:
-                "radial-gradient(ellipse at 15% 20%, rgba(255,255,255,0.14), transparent 42%), radial-gradient(ellipse at 85% 85%, rgba(56,140,180,0.24), transparent 46%)",
+                "radial-gradient(ellipse at 15% 20%, rgba(255,255,255,0.14), transparent 42%), radial-gradient(ellipse at 85% 85%, rgba(242,102,43,0.3), transparent 46%)",
             }}
             aria-hidden
           />
 
           <div
-            className="pointer-events-none absolute inset-x-0 -bottom-32 flex justify-center opacity-[0.18] md:-bottom-40 md:opacity-[0.22]"
+            className="brand-pattern pointer-events-none absolute inset-0 opacity-[0.09]"
             aria-hidden
-          >
-            <Image
-              src="/media/dubai-skyline-silhouette.webp"
-              alt=""
-              width={1400}
-              height={360}
-              className="mx-auto h-auto w-[92%] max-w-5xl brightness-0 invert md:w-[88%]"
-              sizes="(max-width: 1400px) 92vw, 1100px"
-            />
-          </div>
+          />
 
           <div className="relative z-10 flex flex-col items-center px-8 py-14 text-center md:px-14 md:py-[4.5rem]">
             <div className="mx-auto max-w-3xl">

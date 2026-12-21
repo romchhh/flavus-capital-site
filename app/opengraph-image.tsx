@@ -16,9 +16,9 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 72,
-          background: "linear-gradient(145deg, #163a52 0%, #11151c 55%, #2a3340 100%)",
-          color: "#ffffff",
-          fontFamily: "Georgia, serif",
+          background: "#F2662B",
+          color: "#F6F6F6",
+          fontFamily: "sans-serif",
         }}
       >
         <div
@@ -27,20 +27,20 @@ export default function OpenGraphImage() {
             fontSize: 28,
             letterSpacing: "0.18em",
             textTransform: "uppercase",
-            opacity: 0.72,
+            opacity: 0.82,
           }}
         >
-          Real Estate Agency
+          Capital Real Estate
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
-          <div style={{ display: "flex", fontSize: 72, fontWeight: 700, lineHeight: 1.05 }}>
-            {site.name}
+          <div style={{ display: "flex", fontSize: 84, fontWeight: 700, lineHeight: 1.02 }}>
+            FLAVUS
           </div>
-          <div style={{ display: "flex", fontSize: 36, opacity: 0.88, maxWidth: 820 }}>
+          <div style={{ display: "flex", fontSize: 36, opacity: 0.92, maxWidth: 820 }}>
             {site.tagline}
           </div>
         </div>
-        <div style={{ display: "flex", fontSize: 24, opacity: 0.7 }}>
+        <div style={{ display: "flex", fontSize: 24, opacity: 0.8 }}>
           Buy · Sell · Rent Out · Property Health Check
         </div>
       </div>

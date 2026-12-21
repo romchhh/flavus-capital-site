@@ -18,7 +18,7 @@ export default function NotFound() {
         className="pointer-events-none absolute inset-0 opacity-70"
         style={{
           background:
-            "radial-gradient(ellipse at 20% 10%, rgba(22,58,82,0.12), transparent 45%), radial-gradient(ellipse at 80% 90%, rgba(17,21,28,0.08), transparent 40%)",
+            "radial-gradient(ellipse at 20% 10%, rgba(242,102,43,0.16), transparent 45%), radial-gradient(ellipse at 80% 90%, rgba(5,80,86,0.1), transparent 40%)",
         }}
         aria-hidden
       />

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
-import { UserFocus } from "@phosphor-icons/react";
+import Image from "next/image";
 import { aboutHighlights, aboutParagraphs } from "@/lib/site";
 import { fadeUp, stagger } from "@/lib/motion";
 import { SiteIcon } from "./icons";
@@ -21,11 +21,18 @@ export default function About() {
         >
           <div className="shell">
             <div className="shell-inner relative aspect-[4/5] overflow-hidden">
-              <div className="absolute inset-0 bg-[linear-gradient(145deg,#163a52_0%,#11151c_58%,#2a3340_100%)]" />
-              <div className="absolute inset-0 opacity-40 [background-image:radial-gradient(circle_at_28%_18%,rgba(255,255,255,0.28),transparent_42%),radial-gradient(circle_at_78%_78%,rgba(56,140,180,0.28),transparent_40%)]" />
+              <div className="absolute inset-0 bg-[linear-gradient(145deg,#f2662b_0%,#055056_52%,#06202b_100%)]" />
+              <div className="brand-pattern absolute inset-0 opacity-[0.14]" />
+              <div className="absolute inset-0 opacity-40 [background-image:radial-gradient(circle_at_28%_18%,rgba(255,255,255,0.28),transparent_42%),radial-gradient(circle_at_78%_78%,rgba(242,102,43,0.28),transparent_40%)]" />
               <div className="relative z-10 flex h-full flex-col items-center justify-center p-10 text-center">
-                <div className="mb-6 flex h-32 w-32 items-center justify-center rounded-full border border-white/25 bg-white/12">
-                  <UserFocus className="h-14 w-14 text-white" weight="regular" />
+                <div className="mb-6 flex h-32 w-32 items-center justify-center rounded-[1.6rem] bg-[var(--accent)] shadow-[0_18px_40px_rgba(6,32,43,0.22)]">
+                  <Image
+                    src="/brand/mark-dark.png"
+                    alt=""
+                    width={72}
+                    height={104}
+                    className="h-[4.5rem] w-auto object-contain"
+                  />
                 </div>
                 <p className="card-title card-title-light">Founder portrait</p>
                 <p className="body-copy body-copy-light mt-3 max-w-[260px]">

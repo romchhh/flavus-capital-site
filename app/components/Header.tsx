@@ -1,11 +1,13 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { List, X, WhatsappLogo } from "@phosphor-icons/react";
 import { site, whatsappUrl } from "@/lib/site";
 import { useEnquiry } from "./EnquiryProvider";
 import EnquiryArrow from "./EnquiryArrow";
+import BrandLogo from "./BrandLogo";
 
 const nav = [
   { href: "#services", label: "Services" },
@@ -53,11 +55,23 @@ export default function Header() {
           <Link
             href="#home"
             onClick={close}
-            className={`display text-2xl tracking-tight transition-colors md:text-[1.7rem] ${
-              solid ? "text-[var(--ink)]" : "text-white"
-            }`}
+            className="flex min-w-0 items-center"
+            aria-label={site.name}
           >
-            {site.name}
+            <Image
+              src={solid ? "/brand/mark-dark.png" : "/brand/mark-light.png"}
+              alt=""
+              width={36}
+              height={52}
+              priority
+              className="h-9 w-auto sm:hidden"
+              aria-hidden
+            />
+            <BrandLogo
+              variant={solid ? "dark" : "light"}
+              priority
+              className="hidden h-9 w-auto sm:block md:h-10"
+            />
           </Link>
 
           <nav className="hidden items-center gap-9 lg:flex">

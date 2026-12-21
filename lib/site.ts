@@ -1,4 +1,4 @@
-/** Site config for Flavus Capital. Replace placeholders when brandbook and contacts arrive. */
+/** Site config for Flavus Capital. */
 
 export const site = {
   name: "Flavus Capital",
@@ -15,11 +15,11 @@ export const site = {
   url: "https://flavuscapital.com",
   ogImage: "/media/hero-mural.webp",
   /** Digits only, country code included. */
-  whatsappNumber: "971527199352",
-  phoneDisplay: "+971 52 719 9352",
-  phoneHref: "tel:+971527199352",
-  email: "Customercare@flavus.ae",
-  emailHref: "mailto:Customercare@flavus.ae",
+  whatsappNumber: "971585930042",
+  phoneDisplay: "+971 58 593 0042",
+  phoneHref: "tel:+971585930042",
+  email: "customercare@flavuscapital.ae",
+  emailHref: "mailto:customercare@flavuscapital.ae",
   creator: {
     name: "Telebots",
     url: "https://telebots.site/en",

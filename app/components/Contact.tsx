@@ -138,7 +138,7 @@ export default function Contact() {
                     <span className="block text-sm text-[var(--ink-muted)]">
                       {item.label}
                     </span>
-                    <span className="mt-0.5 inline-flex items-center gap-1 text-lg font-semibold text-[var(--ink)] group-hover:text-[var(--accent)]">
+                    <span className="mt-0.5 inline-flex max-w-full items-center gap-1 break-all text-lg font-semibold text-[var(--ink)] group-hover:text-[var(--accent)]">
                       {item.value}
                       {item.external && (
                         <ArrowUpRight className="h-4 w-4 opacity-50" weight="bold" />

@@ -5,6 +5,7 @@ import {
   WhatsappLogo,
 } from "@phosphor-icons/react/dist/ssr";
 import { site, whatsappUrl } from "@/lib/site";
+import BrandLogo from "./BrandLogo";
 
 const explore = [
   { href: "#services", label: "Services" },
@@ -18,9 +19,9 @@ export default function Footer() {
     <footer className="border-t border-[var(--line)] bg-white">
       <div className="page-wrap flex flex-col gap-12 py-14 text-center md:grid md:grid-cols-12 md:gap-10 md:py-20 md:text-left">
         <div className="md:col-span-5">
-          <p className="display text-3xl text-[var(--ink)] md:text-3xl">
-            {site.name}
-          </p>
+          <div className="flex justify-center md:justify-start">
+            <BrandLogo variant="dark" className="h-11 w-auto md:h-12" />
+          </div>
           <p className="body-copy mx-auto mt-4 max-w-sm md:mx-0">
             Full-service real estate across the UAE. Buy, sell, rent out and
             decide the next move for your property with clear local advice.
@@ -64,7 +65,7 @@ export default function Footer() {
                 className="h-5 w-5 text-[var(--accent)]"
                 weight="regular"
               />
-              {site.email}
+              <span className="break-all">{site.email}</span>
             </a>
             <a
               href={whatsappUrl("general")}

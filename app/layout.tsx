@@ -1,16 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, Syne } from "next/font/google";
+import { Source_Sans_3 } from "next/font/google";
 import JsonLd from "./components/JsonLd";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const syne = Syne({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
-});
-
-const manrope = Manrope({
+const sourceSans = Source_Sans_3({
   variable: "--font-body",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
@@ -18,8 +12,8 @@ const manrope = Manrope({
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#163a52" },
+    { media: "(prefers-color-scheme: light)", color: "#F2662B" },
+    { media: "(prefers-color-scheme: dark)", color: "#06202B" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -122,7 +116,7 @@ export default function RootLayout({
           title="LLM full summary"
         />
       </head>
-      <body className={`${syne.variable} ${manrope.variable} antialiased`}>
+      <body className={`${sourceSans.variable} antialiased`}>
         <JsonLd />
         <div className="site-grain" aria-hidden />
         {children}
