@@ -180,7 +180,7 @@ export default function Hero() {
                   initial={reduce ? false : { opacity: 0, y: 24 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 0.12, ease: easeOut }}
-                  className="copy-justify mt-6 max-w-xl text-lg font-medium leading-snug text-white/90 md:max-w-2xl md:text-xl"
+                  className="mt-6 max-w-xl text-left text-lg font-medium leading-snug text-white/90 md:max-w-2xl md:text-xl"
                 >
                   {site.heroLine}
                 </motion.p>
@@ -202,13 +202,15 @@ export default function Hero() {
                     <EnquiryArrow className="ml-auto shrink-0 transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </button>
 
-                  <div className="flex items-center gap-3">
+                  <div className="flex w-full items-center gap-3 sm:w-auto">
                     <Link
                       href="#services"
-                      className="btn btn-secondary group flex-1 sm:flex-none"
+                      className="btn btn-secondary group min-w-0 flex-1 pl-5 pr-2 sm:flex-none sm:px-7"
                     >
-                      Our services
-                      <span className="btn-arrow !h-11 !w-11 bg-white/15 transition-transform duration-500 group-hover:translate-y-0.5">
+                      <span className="min-w-0 flex-1 text-left sm:flex-none">
+                        Our services
+                      </span>
+                      <span className="btn-arrow ml-auto !h-11 !w-11 shrink-0 bg-white/15 transition-transform duration-500 group-hover:translate-y-0.5 sm:ml-0">
                         <ArrowDown className="h-5 w-5" weight="bold" />
                       </span>
                     </Link>
