@@ -24,7 +24,7 @@ export default function Coverage() {
             {coverageTitle}
           </p>
           <h2 className="section-title mt-3">{coverageLead}</h2>
-          <p className="section-lead mx-auto md:mx-0">{coverageText}</p>
+          <p className="section-lead copy-justify mx-auto md:mx-0">{coverageText}</p>
         </motion.div>
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
@@ -45,7 +45,7 @@ export default function Coverage() {
                 <h3 className="card-title text-pretty !text-[1.35rem] md:!text-[1.55rem]">
                   {item.title}
                 </h3>
-                <p className="body-copy mt-3 text-pretty">{item.text}</p>
+                <p className="body-copy mt-3 w-full">{item.text}</p>
               </div>
             </motion.div>
           ))}

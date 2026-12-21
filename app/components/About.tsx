@@ -49,7 +49,7 @@ export default function About() {
             {aboutParagraphs.map((paragraph) => (
               <p
                 key={paragraph.slice(0, 24)}
-                className="body-copy !text-[1.15rem] md:!text-[1.25rem]"
+                className="body-copy copy-justify w-full !text-[1.15rem] md:!text-[1.25rem]"
               >
                 {paragraph}
               </p>
@@ -72,7 +72,7 @@ export default function About() {
                 <h3 className="card-title text-pretty !text-[1.35rem] md:!text-[1.5rem]">
                   {item.title}
                 </h3>
-                <p className="body-copy mt-3 text-pretty">{item.text}</p>
+                <p className="body-copy mt-3 w-full">{item.text}</p>
               </motion.div>
             ))}
           </div>

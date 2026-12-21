@@ -21,7 +21,7 @@ export default function HowWeWork() {
             <p className="mt-3 text-xl font-semibold text-[var(--ink)] md:text-2xl">
               A Clear Process, From Brief to Completion
             </p>
-            <p className="section-lead">
+            <p className="section-lead copy-justify">
               We bring structure to each property decision, with clear advice and
               coordinated support at every stage.
             </p>
@@ -51,7 +51,7 @@ export default function HowWeWork() {
                 <SiteIcon name={step.icon} weight="regular" />
               </div>
               <h3 className="card-title">{step.title}</h3>
-              <p className="body-copy mt-3.5 text-pretty">{step.text}</p>
+              <p className="body-copy mt-3.5 w-full">{step.text}</p>
             </motion.div>
           ))}
         </div>

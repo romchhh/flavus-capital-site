@@ -20,7 +20,7 @@ export default function Services() {
           className="mb-14 max-w-3xl md:mb-16"
         >
           <h2 className="section-title">Services</h2>
-          <p className="section-lead">{servicesIntro}</p>
+          <p className="section-lead copy-justify">{servicesIntro}</p>
         </motion.div>
 
         <div className="grid grid-cols-1 gap-5 md:grid-cols-12 md:gap-6">
@@ -68,7 +68,7 @@ export default function Services() {
                       <h3 className="display text-[1.7rem] leading-[1.12] text-white md:text-[2.35rem] lg:text-[2.7rem]">
                         {service.title}
                       </h3>
-                      <p className="body-copy body-copy-light mt-3 text-pretty">
+                      <p className="body-copy body-copy-light copy-justify mt-3 w-full">
                         {service.description}
                       </p>
                       <ul className="mt-5 space-y-2.5">
@@ -81,7 +81,7 @@ export default function Services() {
                               className="mt-0.5 h-5 w-5 shrink-0 text-white/90"
                               weight="bold"
                             />
-                            <span className="text-pretty">{point}</span>
+                            <span className="copy-justify min-w-0 flex-1">{point}</span>
                           </li>
                         ))}
                       </ul>

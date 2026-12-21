@@ -131,7 +131,7 @@ export default function EnquiryModal({
         {status === "success" ? (
           <div className="pb-1 text-center sm:text-left">
             <p className="display text-3xl text-[var(--ink)]">Thank you</p>
-            <p className="mt-2 text-base leading-relaxed text-[var(--ink-muted)]">
+            <p className="copy-justify mt-2 text-base leading-relaxed text-[var(--ink-muted)]">
               Your enquiry has been sent. We will get back to you shortly.
             </p>
           </div>

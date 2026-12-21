@@ -53,7 +53,7 @@ export default function PropertyHealthCheck() {
               <h2 className="section-title section-title-light mt-3">
                 What&apos;s the Right Next Step for Your Property?
               </h2>
-              <p className="section-lead section-lead-light">
+              <p className="section-lead section-lead-light copy-justify">
                 We review comparable sales, rental demand and ownership costs to
                 help you assess whether to hold, rent out or sell.
               </p>
@@ -92,7 +92,7 @@ export default function PropertyHealthCheck() {
                   <h3 className="card-title card-title-light !text-[1.35rem] md:!text-[1.55rem]">
                     {pillar.title}
                   </h3>
-                  <p className="body-copy body-copy-light mt-2.5 !text-[1rem] md:!text-[1.05rem]">
+                  <p className="body-copy body-copy-light copy-justify mt-2.5 w-full !text-[1rem] md:!text-[1.05rem]">
                     {pillar.text}
                   </p>
                 </motion.div>

@@ -75,7 +75,7 @@ export default function Contact() {
       <div className="page-wrap grid grid-cols-1 gap-14 md:grid-cols-12 md:gap-16">
         <motion.div {...(reduce ? {} : fadeUp)} className="md:col-span-5">
           <h2 className="section-title">Let&apos;s Discuss Your Property Plans</h2>
-          <p className="section-lead max-w-md">
+          <p className="section-lead copy-justify max-w-md">
             Tell us what you&apos;re looking to buy, sell, rent or review. Share
             a few details and our team will come back with clear next steps.
           </p>
@@ -171,7 +171,7 @@ export default function Contact() {
                   <h3 className="display text-2xl text-[var(--ink)] md:text-[1.75rem]">
                     Start an Enquiry
                   </h3>
-                  <p className="mt-1.5 text-base text-[var(--ink-muted)]">
+                  <p className="copy-justify mt-1.5 text-base text-[var(--ink-muted)]">
                     Prefer a written brief? Use the form and we will follow up.
                   </p>
                 </div>

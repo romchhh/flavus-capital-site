@@ -95,7 +95,7 @@ function HeroCards({
                       <h3 className="card-title card-title-light !text-[1.35rem] leading-snug md:!text-[1.5rem]">
                         {card.title}
                       </h3>
-                      <p className="body-copy body-copy-light mt-2.5 !text-[0.95rem] leading-relaxed md:!text-[1.02rem]">
+                      <p className="body-copy body-copy-light copy-justify mt-2.5 w-full !text-[0.95rem] leading-relaxed md:!text-[1.02rem]">
                         {card.text}
                       </p>
                       <span className="mt-3.5 inline-flex items-center gap-1.5 text-base font-semibold text-white md:text-lg">
@@ -180,7 +180,7 @@ export default function Hero() {
                   initial={reduce ? false : { opacity: 0, y: 24 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 0.12, ease: easeOut }}
-                  className="mt-6 max-w-xl text-lg font-medium leading-snug text-white/90 md:max-w-2xl md:text-xl"
+                  className="copy-justify mt-6 max-w-xl text-lg font-medium leading-snug text-white/90 md:max-w-2xl md:text-xl"
                 >
                   {site.heroLine}
                 </motion.p>

@@ -158,7 +158,6 @@ textarea {
   font-size: 1.125rem;
   line-height: 1.65;
   color: var(--ink-muted);
-  text-wrap: pretty;
 }
 
 @media (min-width: 768px) {
@@ -198,6 +197,35 @@ textarea {
 
 .body-copy-light {
   color: rgba(255, 255, 255, 0.92);
+}
+
+.section-lead,
+.copy-justify {
+  text-align: justify;
+  text-align-last: start;
+  text-justify: inter-word;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+  text-wrap: wrap;
+}
+
+.text-center .section-lead,
+.text-center .copy-justify {
+  text-align-last: center;
+}
+
+@media (min-width: 640px) {
+  .sm\:text-left .section-lead,
+  .sm\:text-left .copy-justify {
+    text-align-last: start;
+  }
+}
+
+@media (min-width: 768px) {
+  .md\:text-left .section-lead,
+  .md\:text-left .copy-justify {
+    text-align-last: start;
+  }
 }
 
 .icon-bubble {

@@ -22,7 +22,7 @@ export default function Footer() {
           <div className="flex justify-center md:justify-start">
             <BrandLogo variant="dark" className="h-11 w-auto md:h-12" />
           </div>
-          <p className="body-copy mx-auto mt-4 max-w-sm md:mx-0">
+          <p className="body-copy copy-justify mx-auto mt-4 w-full max-w-sm md:mx-0">
             Full-service real estate across the UAE. Buy, sell, rent out and
             decide the next move for your property with clear local advice.
           </p>

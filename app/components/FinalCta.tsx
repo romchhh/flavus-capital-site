@@ -35,7 +35,7 @@ export default function FinalCta() {
               <h2 className="section-title section-title-light">
                 Let&apos;s Discuss Your Property Plans
               </h2>
-              <p className="section-lead section-lead-light mx-auto">
+              <p className="section-lead section-lead-light copy-justify mx-auto">
                 Tell us what you&apos;re looking to buy, sell, rent or review.
                 Share a few details and our team will come back with clear next
                 steps.

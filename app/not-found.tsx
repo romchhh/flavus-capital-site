@@ -30,7 +30,7 @@ export default function NotFound() {
         <h1 className="display mt-4 text-4xl text-[var(--ink)] md:text-6xl">
           Page not found
         </h1>
-        <p className="mx-auto mt-5 max-w-md text-lg leading-relaxed text-[var(--ink-muted)]">
+        <p className="copy-justify mx-auto mt-5 max-w-md text-lg leading-relaxed text-[var(--ink-muted)]">
           This link does not lead anywhere on {site.name}. Head back home or
           message us on WhatsApp and we will help from there.
         </p>
