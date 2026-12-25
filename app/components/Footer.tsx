@@ -17,10 +17,10 @@ const explore = [
 export default function Footer() {
   return (
     <footer className="border-t border-[var(--line)] bg-white">
-      <div className="page-wrap flex flex-col gap-12 py-14 text-center md:grid md:grid-cols-12 md:gap-10 md:py-20 md:text-left">
+      <div className="page-wrap flex flex-col gap-8 py-12 text-center md:grid md:grid-cols-12 md:gap-10 md:py-20 md:text-left">
         <div className="md:col-span-5">
           <div className="flex justify-center md:justify-start">
-            <BrandLogo variant="dark" className="h-11 w-auto md:h-12" />
+            <BrandLogo variant="dark" className="h-10 w-auto md:h-11" />
           </div>
           <p className="body-copy copy-justify mx-auto mt-4 w-full max-w-sm md:mx-0">
             Full-service real estate across the UAE. Buy, sell, rent out and

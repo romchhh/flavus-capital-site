@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { List, X, WhatsappLogo } from "@phosphor-icons/react";
@@ -18,19 +17,7 @@ const nav = [
 
 export default function Header() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const { openEnquiry } = useEnquiry();
-
-  useEffect(() => {
-    const el = document.getElementById("nav-sentinel");
-    if (!el) return;
-    const io = new IntersectionObserver(
-      ([entry]) => setScrolled(!entry.isIntersecting),
-      { threshold: 0 },
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -40,37 +27,21 @@ export default function Header() {
   }, [open]);
 
   const close = () => setOpen(false);
-  const solid = scrolled || open;
 
   return (
     <>
       <header className="fixed inset-x-0 top-0 z-50 px-5 pt-5 md:px-8 md:pt-6">
-        <div
-          className={`mx-auto flex h-[74px] max-w-[1400px] items-center justify-between rounded-full px-5 transition-all duration-500 ease-[var(--ease-soft)] md:h-[82px] md:px-8 ${
-            solid
-              ? "bg-white/90 shadow-[var(--shadow-soft)] ring-1 ring-black/5 backdrop-blur-2xl"
-              : "bg-white/12 ring-1 ring-white/20 backdrop-blur-md"
-          }`}
-        >
+        <div className="mx-auto flex h-[74px] max-w-[1400px] items-center justify-between gap-2 rounded-full bg-[var(--accent)] px-3 shadow-[0_16px_40px_rgba(242,102,43,0.28)] ring-1 ring-white/20 sm:gap-3 sm:px-4 md:h-[82px] md:px-8">
           <Link
             href="#home"
             onClick={close}
             className="flex min-w-0 items-center"
             aria-label={site.name}
           >
-            <Image
-              src={solid ? "/brand/mark-dark.png" : "/brand/mark-light.png"}
-              alt=""
-              width={36}
-              height={52}
-              priority
-              className="h-9 w-auto sm:hidden"
-              aria-hidden
-            />
             <BrandLogo
-              variant={solid ? "dark" : "light"}
+              variant="light"
               priority
-              className="hidden h-9 w-auto sm:block md:h-10"
+              className="h-7 w-auto max-w-[min(46vw,11.5rem)] object-contain object-left sm:h-8 sm:max-w-none md:h-10"
             />
           </Link>
 
@@ -79,28 +50,21 @@ export default function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`text-[1.05rem] font-medium transition-colors duration-300 ${
-                  solid
-                    ? "text-[var(--ink-muted)] hover:text-[var(--ink)]"
-                    : "text-white/80 hover:text-white"
-                }`}
+                className="text-[1.05rem] font-medium text-white/85 transition-colors duration-300 hover:text-white"
               >
                 {item.label}
               </Link>
             ))}
           </nav>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex shrink-0 items-center gap-2 md:gap-2.5">
             <button
               type="button"
               onClick={() => openEnquiry("general")}
-              className={`group inline-flex items-center justify-between gap-2 rounded-full py-1 pr-1 pl-3.5 text-sm font-semibold transition-all duration-300 active:scale-[0.98] sm:min-w-[9.5rem] sm:gap-3 sm:py-1.5 sm:pr-1.5 sm:pl-5 sm:text-[1.05rem] ${
-                solid
-                  ? "bg-[var(--surface-soft)] text-[var(--ink)] hover:bg-black/5"
-                  : "bg-white/12 text-white ring-1 ring-white/25 hover:bg-white/18"
-              }`}
+              aria-label="Enquire"
+              className="group inline-flex items-center justify-between gap-2 rounded-full bg-white py-1 pr-1 pl-1 text-sm font-semibold text-[var(--ink)] transition-all duration-300 hover:bg-white/90 active:scale-[0.98] min-[380px]:pl-3.5 sm:min-w-[9.5rem] sm:gap-3 sm:py-1.5 sm:pr-1.5 sm:pl-5 sm:text-[1.05rem]"
             >
-              Enquire
+              <span className="hidden min-[380px]:inline">Enquire</span>
               <EnquiryArrow
                 size="sm"
                 className="ml-auto transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
@@ -111,11 +75,7 @@ export default function Header() {
               href={whatsappUrl("general")}
               target="_blank"
               rel="noopener noreferrer"
-              className={`hidden items-center gap-2.5 rounded-full px-5 py-3 text-[1.05rem] font-semibold transition-all duration-300 active:scale-[0.98] md:inline-flex ${
-                solid
-                  ? "bg-[var(--ink)] text-white hover:bg-[var(--accent)]"
-                  : "bg-white text-[var(--ink)] hover:bg-white/90"
-              }`}
+              className="hidden items-center gap-2.5 rounded-full bg-white px-5 py-3 text-[1.05rem] font-semibold text-[var(--ink)] transition-all duration-300 hover:bg-white/90 active:scale-[0.98] md:inline-flex"
             >
               <WhatsappLogo weight="fill" className="h-5 w-5" />
               WhatsApp
@@ -124,11 +84,7 @@ export default function Header() {
             <button
               type="button"
               onClick={() => setOpen((v) => !v)}
-              className={`inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors lg:hidden ${
-                solid
-                  ? "text-[var(--ink)] hover:bg-black/5"
-                  : "text-white hover:bg-white/10"
-              }`}
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/15 lg:hidden"
               aria-label={open ? "Close menu" : "Open menu"}
               aria-expanded={open}
             >

@@ -13,8 +13,8 @@ export default function BrandLogo({
     <Image
       src={variant === "light" ? "/brand/logo-light.png" : "/brand/logo-dark.png"}
       alt="Flavus Capital Real Estate"
-      width={1822}
-      height={401}
+      width={2507}
+      height={571}
       priority={priority}
       className={className}
     />
